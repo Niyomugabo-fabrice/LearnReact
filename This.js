@@ -22,4 +22,18 @@ class Car
 }
 const myobject=new Car();
 myobject.show();
+// "this " keyword in the arrow function
+//in the arrow function "this "key word presents the Head object no matter who called the function
+class Person
+{
+    constructor(name)
+    {
+        this.Name=name;
+    }
+    sayhello=()=>{
+        console.log("Hello, "+ this.Name);
+    }
+}
+const myobj=new Person("Kagabo");
+myobj.sayhello();
 
