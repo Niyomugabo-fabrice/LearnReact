@@ -8,3 +8,5 @@ student={
     }
 }
 student.greet()
+// "this" in the normal function
+
