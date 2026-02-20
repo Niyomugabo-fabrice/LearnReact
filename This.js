@@ -9,4 +9,17 @@ student={
 }
 student.greet()
 // "this" in the normal function
+class Car
+{
+    constructor(name)
+    {
+        this.name="Toyota";
+    }
+    show()
+    {
+        console.log("Name of the car was "+ this.name);
+    }
+}
+const myobject=new Car();
+myobject.show();
 
