@@ -1,6 +1,6 @@
 const names=["Kagabo","Fabrice","Mugabo","Keza","Musa"];
-for(let name of names)// for ... of  array loop in js
+for( let i in names)// this is for in loop 
 {
-    console.log(name);
+    console.log(names[i]);
 }
 
