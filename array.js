@@ -15,4 +15,10 @@ sn=numbers.sort();
 console.log(sn);
 names=["Kagabo","Fabrice","Mugabo","Keza","Musa"];
 console.log(names.sort());
-//this means that array can sort the element both number and the strings 
+//that means that array can sort the element both number and the strings 
+//let us see the array Loop
+for(let i=0;i<names.length;i++) // normal for loop in js array
+{
+    console.log(names[i]);
+}
+
