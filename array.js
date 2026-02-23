@@ -7,3 +7,7 @@ const Person=[
 console.log(Person);
 console.log(Names);
 console.log(Address);
+// array also has the method that changes array to string for example
+const numbers=[12,14,13,31,43,41];
+S=numbers.toString();
+console.log(S);
