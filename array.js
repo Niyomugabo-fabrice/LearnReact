@@ -5,3 +5,5 @@ const Person=[
     age=22,
 ]
 console.log(Person);
+console.log(Names);
+console.log(Address);
